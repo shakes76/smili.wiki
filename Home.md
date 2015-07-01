@@ -27,7 +27,7 @@ On Ubuntu linux systems (12.04+), simply install the repository version of Qt, V
 For ITK 3 builds, I suggest a local build of ITK 3 with review enabled to get all the features currently available.
 
 ## Build Steps
-Detailed build instructions can be found on the [[Building]]. It goes something like:
+Detailed build instructions can be found on the [[Building]] page. It goes something like:
 
     mkdir build
     cd build
