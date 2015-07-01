@@ -26,11 +26,12 @@ https://www.youtube.com/channel/UCD-hU6IF2qGlz7roexAUj1Q
 This plugin requires PythonQt 2.1 or above to be installed from the repository.
 
 ## Windows
-
+See videos on youtube found on the SMILI channel: https://www.youtube.com/channel/UCD-hU6IF2qGlz7roexAUj1Q
 ### Get Qt 4 Setup
 It is best to grab the Qt 4.6 or above binary from the Qt-x64 project of SourceForge (http://sourceforge.net/projects/qtx64/).
 
 ### Building ITK
+See video: https://www.youtube.com/watch?v=gsW-1HpE2nQ
 Consult the ITK documentation: http://www.itk.org/Wiki/ITK/Configuring_and_Building
 * Download ITK from itk.org. 
 * Open CMake-GUI and select the source firectory and create a directory for the binaries
@@ -40,6 +41,7 @@ Consult the ITK documentation: http://www.itk.org/Wiki/ITK/Configuring_and_Build
 * Open solution etc. and build making sure the architecture and build type (Release etc.) is consistent throughout.
 
 ### Building VTK
+See video: https://www.youtube.com/watch?v=h9IzPHPj37U
 Consult the VTK documentation: http://www.vtk.org/Wiki/VTK/Configure_and_Build
 * Download VTK from vtk.org
 * Open CMake-GUI and select the source firectory and create a directory for the binaries
@@ -52,6 +54,7 @@ Consult the VTK documentation: http://www.vtk.org/Wiki/VTK/Configure_and_Build
 * Open solution etc. and build making sure the architecture and build type (Release etc.) is consistent throughout.
 
 ### Building SMILI
+See video: https://www.youtube.com/watch?v=JQtg_dR0qVI
 * Open CMake-GUI and select the source firectory and create a directory for the binaries
 * Select your build environment/compiler
 * Qt 4 library will likely not be found so just point the QT_QMAKE_EXECUTABLE to the qmake.exe file in the unzipped binary bin directory.
