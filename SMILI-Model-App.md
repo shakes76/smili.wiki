@@ -1,6 +1,6 @@
 # SMILI Model/Surface Processing Application (milxModelApp)
 
-This command-line application allows one to process models/surfaces in bulk with simple arguments. Examples of some processing is highlighted below. See also the developer blog post about surface processing.
+This command-line application allows one to process models/surfaces in bulk with simple arguments. Examples of some processing is highlighted below. See also the [developer blog post](http://l3mmings.blogspot.com.au/2015/06/meshsurface-processing-with-command.html) about surface processing.
 
 Duplicate/copy contents:
 
