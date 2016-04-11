@@ -39,7 +39,7 @@ Use the BUILD_VIEWER to ON to build sMILX and BUILD_PLUGINS to ON to build plugi
 ## Processing Applications
 SMILI comes shipped with a number of command-line image processing apps that can be useful when batching or script processing a large number of images/models. These apps utilise the same algorithms as the GUI sMILX application, so they produce consistent results. There are two main applications for processing:
 * SMILI Image App - 2D/3D and limited 4D processing image processing such as smoothing, thresholding etc.
-* SMILI Model App - surfaces, meshes, models and polydata processing such as smoothing, decimating etc.
+* [[SMILI Model App]] - surfaces, meshes, models and polydata processing such as smoothing, decimating etc.
 
 ## Plugins for sMILX
 * For building SMILX Python Plugin
