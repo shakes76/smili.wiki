@@ -19,3 +19,4 @@ Initial thoughts on a roadmap for SMILI development.
 
 ## Projects
 1. Super fast image viewer based on SMILI barebones in development.
+2. Android scientific viewer app
