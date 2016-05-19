@@ -2,7 +2,7 @@
 Initial thoughts on a roadmap for SMILI development.
 
 ## Q2 2016
-1. Qt 5 support to be added (see topic branch [topic-qt](https://github.com/shakes76/smili/tree/topic-qt5) for progress)
+1. Qt 5 support to be added (see topic branch [topic-qt5](https://github.com/shakes76/smili/tree/topic-qt5) for progress)
 2. Improved blending support 
 3. Issues 9, 7, 5, 10
 
