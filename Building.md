@@ -19,7 +19,7 @@ Install it from the repository using the packages: libqt4-dev and libqtwebkit-de
 We need to build VTK 6.3 or VTK 7.0 with Qt 4 before building SMILI. I got CMake errors with VTK 6.3 and VTK 7.0.0, so used a newer patched version of 7.1.0 from [here](https://gitlab.kitware.com/vtk/vtk/tree/v7.1.0). The error is due to having too new version of GCC (see [this answer](http://vtk.1045678.n5.nabble.com/Problem-with-building-VTK-td5742905.html)). I also built VTK 6.3.0 with the simple changes in the answer.
 
 #### SMILI
-There is a [bug with Qt4 WebKit](https://bugzilla.redhat.com/show_bug.cgi?id=1396755) for the GCC compiler with Ubuntu 18.04. I have created a branch with the help assistant disabled as a workaround.
+There is a [bug with Qt4 WebKit](https://bugzilla.redhat.com/show_bug.cgi?id=1396755) for the GCC compiler with Ubuntu 18.04. I have created [a special branch](https://github.com/shakes76/smili/tree/ubuntu-1804) with the help assistant disabled as a workaround.
 
 ## Windows
 See videos on youtube found on the SMILI channel: https://www.youtube.com/channel/UCD-hU6IF2qGlz7roexAUj1Q
