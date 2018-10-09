@@ -10,7 +10,13 @@
 Ubuntu 18.04 no longer ships with VTK 6 with Qt 4, but instead ships with Qt 5. There are two methods for building SMILI with Qt 4 or Qt 5
 
 ### Building with Qt 4
-ITK 4.12 is provided in the repository and so is Qt 4 libraries/headers etc. We need to build VTK 6.3 or VTK 7.0 with Qt 4 before building SMILI. I got CMake errors with VTK 6.3 and VTK 7.0.0, so used a newer patched version of 7.1.0 from [here](https://gitlab.kitware.com/vtk/vtk/tree/v7.1.0). The error is due to having too new version of GCC (see [this answer](http://vtk.1045678.n5.nabble.com/Problem-with-building-VTK-td5742905.html)).
+ITK 4.12 is provided in the repository and so is Qt 4 libraries/headers etc. 
+
+#### Installing Qt 4
+Install it from the repository using the packages: libqt4-dev and libqtwebkit-dev.
+
+#### VTK
+We need to build VTK 6.3 or VTK 7.0 with Qt 4 before building SMILI. I got CMake errors with VTK 6.3 and VTK 7.0.0, so used a newer patched version of 7.1.0 from [here](https://gitlab.kitware.com/vtk/vtk/tree/v7.1.0). The error is due to having too new version of GCC (see [this answer](http://vtk.1045678.n5.nabble.com/Problem-with-building-VTK-td5742905.html)). I also built VTK 6.3.0 with the simple changes in the answer.
 
 ## Windows
 See videos on youtube found on the SMILI channel: https://www.youtube.com/channel/UCD-hU6IF2qGlz7roexAUj1Q
