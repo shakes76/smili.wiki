@@ -9,7 +9,8 @@ Before building, see if we have binaries for your operating system [here](https:
 * You will need the Visualisation Toolkit (VTK) built and/or installed on your OS. VTK 6.3 is recommended and VTK 5.8 for the SSM plugin.
 
 ## Windows
-See videos on youtube found on the SMILI channel: https://www.youtube.com/channel/UCD-hU6IF2qGlz7roexAUj1Q
+Windows installers are provided [here](https://github.com/shakes76/smili/releases). For building tutorials, see videos on youtube found on the SMILI channel: https://www.youtube.com/channel/UCD-hU6IF2qGlz7roexAUj1Q
+
 ### Get Qt 4 Setup
 It is best to grab the Qt 4.6 or above binary from the Qt-x64 project of SourceForge (http://sourceforge.net/projects/qtx64/).
 
@@ -61,7 +62,7 @@ This plugin requires vtkFFMPEGIO module to be built in VTK.
 This plugin requires PythonQt 2.1 or above to be built AND installed.
 
 ## Ubuntu 18.04 LTS
-Ubuntu 18.04 no longer ships with VTK 6 with Qt 4, but instead ships with Qt 5. It also ships with a newer GCC that breaks older Qt and VTK libraries. There are two methods for building SMILI with Qt 4 or Qt 5. Use the [following SMILI branch](https://github.com/shakes76/smili/tree/ubuntu-1804) to build for Ubuntu 18.04.
+Debian packages are provided [here](https://github.com/shakes76/smili/releases). Ubuntu 18.04 no longer ships with VTK 6 with Qt 4, but instead ships with Qt 5. It also ships with a newer GCC that breaks older Qt and VTK libraries. There are two methods for building SMILI with Qt 4 or Qt 5. Use the [following SMILI branch](https://github.com/shakes76/smili/tree/ubuntu-1804) to build for Ubuntu 18.04.
 
 ### Building with Qt 4
 ITK 4.12 is provided in the repository and so is Qt 4 libraries/headers etc. 
