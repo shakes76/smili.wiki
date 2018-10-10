@@ -1,10 +1,12 @@
 ![SMILI Logo](browse/resources/smili_logo.png?raw=true)
 
 # Building SMILI
-* You will need CMake to build SMILI installed on your OS. Get it from cmake.org.
-* You will need the Insight Toolkit (ITK) built and/or installed on your OS. ITK 4.5.x or above for the DICOM plugin and vector image support. ITK 3 is reccomended for the Shape Model (SSM) plugin
-* You will need Qt 4 Framework. Qt 5 is not yet supported.
-* You will need the Visualisation Toolkit (VTK) built and/or installed on your OS. VTK 6.1 or above is reccomended and VTK 5.8 for the SSM plugin.
+Before building, see if we have binaries for your operating system [here](https://github.com/shakes76/smili/releases).
+
+* You will need CMake to build SMILI installed on your OS. Get it from [cmake.org](https://cmake.org/download/).
+* You will need the Insight Toolkit (ITK) built and/or installed on your OS. ITK 4.6.x or above for the DICOM plugin and vector image support. 
+* You will need Qt 4 Framework. Qt 5 is only supported experimentally via [this branch](https://github.com/shakes76/smili/tree/topic-qt5).
+* You will need the Visualisation Toolkit (VTK) built and/or installed on your OS. VTK 6.3 is recommended and VTK 5.8 for the SSM plugin.
 
 ## Windows
 See videos on youtube found on the SMILI channel: https://www.youtube.com/channel/UCD-hU6IF2qGlz7roexAUj1Q
