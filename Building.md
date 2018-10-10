@@ -59,7 +59,7 @@ This plugin requires vtkFFMPEGIO module to be built in VTK.
 This plugin requires PythonQt 2.1 or above to be built AND installed.
 
 ## Ubuntu 18.04 LTS
-Ubuntu 18.04 no longer ships with VTK 6 with Qt 4, but instead ships with Qt 5. There are two methods for building SMILI with Qt 4 or Qt 5
+Ubuntu 18.04 no longer ships with VTK 6 with Qt 4, but instead ships with Qt 5. It also ships with a newer GCC that breaks older Qt and VTK libraries. There are two methods for building SMILI with Qt 4 or Qt 5. Use the [following SMILI branch](https://github.com/shakes76/smili/tree/ubuntu-1804) to build for Ubuntu 18.04.
 
 ### Building with Qt 4
 ITK 4.12 is provided in the repository and so is Qt 4 libraries/headers etc. 
@@ -72,6 +72,9 @@ We need to build VTK 6.3 or VTK 7.0 with Qt 4 before building SMILI. I got CMake
 
 #### SMILI
 There is a [bug with Qt4 WebKit](https://bugzilla.redhat.com/show_bug.cgi?id=1396755) for the GCC compiler with Ubuntu 18.04. I have created [a special branch](https://github.com/shakes76/smili/tree/ubuntu-1804) with the help assistant disabled as a workaround.
+
+### Building with Qt 5
+Use the [SMILI's Qt 5 branch](https://github.com/shakes76/smili/tree/topic-qt5) to build with VTK 6+ and ITK 4. Note that this branch is still under development.
 
 ## Linux
 Follow instructions for your distro below. Generally, just install CMake, ITK 4.x and VTK 6.x from your distro's repository. The remaining aspects are covered in a video on youtube found on the SMILI channel:
