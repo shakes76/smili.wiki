@@ -79,6 +79,15 @@ There is a [bug with Qt4 WebKit](https://bugzilla.redhat.com/show_bug.cgi?id=139
 ### Building with Qt 5
 Use the [SMILI's Qt 5 branch](https://github.com/shakes76/smili/tree/topic-qt5) to build with VTK 6+ and ITK 4. Note that this branch is still under development.
 
+## Fedora 28
+All the libraries to build SMILI are available in the repository, but in unusual install directories that CMake has difficulty finding. VTK, ITK and Qt 4 are all available and easy to setup. I had to do the following for ITK parts as Fedora did not do the dependencies properly (use 'yum install'):
+* Install g++ - package name is unusual: gcc-c++
+* Install GDCM - gdcm-devel.x86_64 gdcm.x86_64
+* Install FFTW - fftw-devel.x86_64 fftw.x86_64
+* Install VXL - vxl-devel.x86_64
+* Wouldn't detect ITK, so set it to path - /usr/lib64/cmake/InsightToolkit
+* Add -fpermissive to CMAKE CXX Flags
+
 ## Linux
 Follow instructions for your distro below. Generally, just install CMake, ITK 4.x and VTK 6.x from your distro's repository. The remaining aspects are covered in a video on youtube found on the SMILI channel:
 https://www.youtube.com/channel/UCD-hU6IF2qGlz7roexAUj1Q
