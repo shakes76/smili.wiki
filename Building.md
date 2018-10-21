@@ -95,11 +95,11 @@ https://www.youtube.com/channel/UCD-hU6IF2qGlz7roexAUj1Q
 ### Building SMILI
 * From the SMILI source directory create a build directory, change to it and run CMake Curses GUI
 
-  '''
+  ```
   mkdir build
   cd build
   ccmake ..
-  '''
+  ```
 * Select your build environment/compiler with the -G option when you run 'ccmake ..' if you want to use other IDEs like Codeblocks etc.
 * Configure and Generate as no other specific settings are required.
 * Open solution etc. and build making sure the architecture and build type (Release etc.) is consistent throughout.
