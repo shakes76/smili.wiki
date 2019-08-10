@@ -77,7 +77,7 @@ We need to build VTK 6.3 or VTK 7.0 with Qt 4 before building SMILI. I got CMake
 There is a [bug with Qt4 WebKit](https://bugzilla.redhat.com/show_bug.cgi?id=1396755) for the GCC compiler with Ubuntu 18.04. I have created [a special branch](https://github.com/shakes76/smili/tree/ubuntu-1804) with the help assistant disabled as a workaround.
 
 ### Building with Qt 5
-Use the [SMILI's Qt 5 branch](https://github.com/shakes76/smili/tree/topic-qt5) to build with VTK 6+ and ITK 4. Note that this branch is still under development.
+Use the [SMILI's Qt 5 branch](https://github.com/shakes76/smili/tree/topic-qt5) to build with VTK 6+ and ITK 4. Note that this branch is still under development. You will also need to install qtwebengine5-dev package to ensure WebEngine Widgets is found.
 
 ## Fedora 28
 RPM packages are provided [here](https://github.com/shakes76/smili/releases). All the libraries to build SMILI are available in the repository, but in unusual install directories that CMake has difficulty finding. VTK, ITK and Qt 4 are all available and easy to setup. I had to do the following for ITK parts as Fedora did not do the dependencies properly (use 'yum install'):
