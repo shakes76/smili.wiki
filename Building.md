@@ -88,6 +88,9 @@ RPM packages are provided [here](https://github.com/shakes76/smili/releases). Al
 * Wouldn't detect ITK, so set it to path - /usr/lib64/cmake/InsightToolkit
 * Add -fpermissive to CMAKE CXX Flags
 
+## Fedora 30
+VTK 5 is not provided and needs to be built. Set CMAKE_CXX_FLAGS as -fpermissive -std=c++98 -DGLX_GLXEXT_LEGACY.
+
 ## Linux
 Follow instructions for your distro below. Generally, just install CMake, ITK 4.x and VTK 6.x from your distro's repository. The remaining aspects are covered in a video on youtube found on the SMILI channel:
 https://www.youtube.com/channel/UCD-hU6IF2qGlz7roexAUj1Q
