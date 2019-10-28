@@ -1,5 +1,3 @@
-![SMILI Logo](browse/resources/smili_logo.png?raw=true)
-
 # Building SMILI
 Before building, see if we have binaries for your operating system [here](https://github.com/shakes76/smili/releases).
 
@@ -51,7 +49,7 @@ See video: https://www.youtube.com/watch?v=JQtg_dR0qVI
 * Configure and Generate as no other specific settings are required.
 * Open solution etc. and build making sure the architecture and build type (Release etc.) is consistent throughout.
 
-###Building Plugins
+### Building Plugins
 #### DICOM Plugin
 This plugin just requires ITK 4.5 or above.
 
@@ -60,6 +58,9 @@ This plugin requires vtkFFMPEGIO module to be built in VTK.
 
 #### Python Plugin
 This plugin requires PythonQt 2.1 or above to be built AND installed.
+
+### Installers
+Software such as Graphviz, MikTex and TexStudio currently interfere with SMILI packaging via NSIS because they install Qt DLLs into the path causing incorrect Qt4 DLLs to be installed and causing hell. Recommend uninstalling these or remove their references within the PATH variable.
 
 ## Ubuntu 18.04 LTS
 Debian packages are provided [here](https://github.com/shakes76/smili/releases). Ubuntu 18.04 no longer ships with VTK 6 with Qt 4, but instead ships with Qt 5. It also ships with a newer GCC that breaks older Qt and VTK libraries. There are two methods for building SMILI with Qt 4 or Qt 5. Use the [following SMILI branch](https://github.com/shakes76/smili/tree/ubuntu-1804) to build for Ubuntu 18.04.
