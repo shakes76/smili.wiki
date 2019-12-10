@@ -5,6 +5,7 @@ Before building, see if we have binaries for your operating system [here](https:
 * You will need the Insight Toolkit (ITK) built and/or installed on your OS. ITK 4.6.x or above for the DICOM plugin and vector image support. 
 * You will need Qt 4 Framework. Qt 5 is only supported experimentally via [this branch](https://github.com/shakes76/smili/tree/topic-qt5).
 * You will need the Visualisation Toolkit (VTK) built and/or installed on your OS. VTK 6.3 is recommended and VTK 5.8 for the SSM plugin.
+* To build support for Freesurfer MGH (*.mgh, *.mgz) files and other ITKIO options, ensure ITK is built with MGHIO etc. and turn on BUILD_ITKIO_SUPPORT (as of > v1.0.4)
 
 ## Windows
 Windows installers are provided [here](https://github.com/shakes76/smili/releases). For building tutorials, see videos on youtube found on the SMILI channel: https://www.youtube.com/channel/UCD-hU6IF2qGlz7roexAUj1Q
