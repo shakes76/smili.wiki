@@ -61,7 +61,7 @@ This plugin requires vtkFFMPEGIO module to be built in VTK.
 This plugin requires PythonQt 2.1 or above to be built AND installed.
 
 #### Shape Model Plugin
-This plugin requires VTK 5.8 or above and the SSM source code found [here](https://sourceforge.net/projects/smili-project/files/Plugin%20Supplementaries/SSMPlugin/). Select the CMake option SSM_LOCAL and build SMILI as usual.
+This plugin requires VTK 5.8 or 5.10.1 and the SSM source code found [here](https://sourceforge.net/projects/smili-project/files/Plugin%20Supplementaries/SSMPlugin/). Select the CMake option SSM_LOCAL and build SMILI as usual.
 
 ### Installers
 Software such as Graphviz, MikTex and TexStudio currently interfere with SMILI packaging via NSIS because they install Qt DLLs into the path causing incorrect Qt4 DLLs to be installed and causing hell. Recommend uninstalling these or remove their references within the PATH variable.
