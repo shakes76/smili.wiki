@@ -71,6 +71,7 @@ Software such as Graphviz, MikTex and TexStudio currently interfere with SMILI p
 ## Ubuntu 22.04 LTS
 SMILI can be built entirely from the libraries from the official repository. I installed the following packages from a clean install:
 * cmake-curses-gui, libvtk7-qt-dev, libinsighttoolkit4-dev, qtwebengine5-dev
+
 I then switched to the 'topic-qt5' branch and cmake build as usual.
 
 ## Ubuntu 18.04 LTS
