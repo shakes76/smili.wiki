@@ -66,6 +66,11 @@ This plugin requires VTK 5.8 or 5.10.1 and the SSM source code found [here](http
 ### Installers
 Software such as Graphviz, MikTex and TexStudio currently interfere with SMILI packaging via NSIS because they install Qt DLLs into the path causing incorrect Qt4 DLLs to be installed and causing hell. Recommend uninstalling these or remove their references within the PATH variable.
 
+## Ubuntu 22.04 LTS
+SMILI can be built entirely from the libraries from the official repository. I installed the following packages from a clean install:
+* cmake-curses-gui, libvtk7-qt-dev, libinsighttoolkit4-dev, qtwebengine5-dev
+I then switched to the 'topic-qt5' branch and cmake build as usual.
+
 ## Ubuntu 18.04 LTS
 Debian packages are provided [here](https://github.com/shakes76/smili/releases). Ubuntu 18.04 no longer ships with VTK 6 with Qt 4, but instead ships with Qt 5. It also ships with a newer GCC that breaks older Qt and VTK libraries. There are two methods for building SMILI with Qt 4 or Qt 5. Use the [following SMILI branch](https://github.com/shakes76/smili/tree/ubuntu-1804) to build for Ubuntu 18.04.
 
