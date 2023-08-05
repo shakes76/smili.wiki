@@ -10,8 +10,10 @@ Before building, see if we have binaries for your operating system [here](https:
 ## Windows
 Windows installers are provided [here](https://github.com/shakes76/smili/releases). For building tutorials, see videos on youtube found on the SMILI channel: https://www.youtube.com/channel/UCD-hU6IF2qGlz7roexAUj1Q
 
-### Get Qt 4 Setup
+### Get Qt 
 It is best to grab the Qt 4.6 or above binary from the Qt-x64 project of SourceForge (http://sourceforge.net/projects/qtx64/). Or the installer I use, which [I have provided](https://sourceforge.net/projects/smili-project/files/Dependencies/) just in case.
+
+You can use Qt 5.13 if you build the 'topic-qt5' branch.
 
 ### Building ITK
 See video: https://www.youtube.com/watch?v=gsW-1HpE2nQ
