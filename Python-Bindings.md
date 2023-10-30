@@ -36,3 +36,6 @@ https://wiki.qt.io/Install_Qt_5_on_Ubuntu
 
 More evidence for bug on type traits
 https://bugreports.qt.io/browse/PYSIDE-1012
+
+Great of example of how to do Python Bindings with PySide2/6
+https://github.com/KDAB/KDDockWidgets
