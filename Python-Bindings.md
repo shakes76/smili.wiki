@@ -1,0 +1,32 @@
+## Ubuntu 22.04 LTS
+Ubuntu 22.04
+
+Build SMILI with Qt5 and VTK 7 from official repo packages by installing cmake-curses-gui, libvtk7-qt-dev, libinsighttoolkit4-dev, qtwebengine5-dev
+
+Install extra Qt5 libs for pyside2 to avoid private/xxx.h errors: qtbase5-private-dev qtdeclarative5-private-dev
+
+Setup Python 3.8 or 3.9 (Install miniconda or micromamba to create Py 3.8 env)
+
+Set the Pyside2 source from releases link below, repo tags and branches have issues with missing pyside2-tools source missing so you want to use the tarball 
+
+Patch the source tarball according to https://github.com/NixOS/nixpkgs/blob/master/pkgs/development/python-modules/shiboken2/nix_compile_cflags.patch
+else you will get type_traits.h errors because libshiboken doesn't setup libclang paths properly. See also https://bugreports.qt.io/browse/PYSIDE-1012
+
+Setup Clang as advised https://doc.qt.io/qtforpython-6/gettingstarted/linux.html
+
+Install prereq packages in Python env by pip install -r requirements.txt
+
+Notes
+If you encounter private/XXXX.h missing, installed the qtbase*-private-dev packages
+If you get rcc missing error, make sure Qt5UITools packages are installed and then ensure the symbolic links being used are set to actual Qt rcc and uic apps
+
+Bug found for 5.15.3
+https://bugreports.qt.io/browse/PYSIDE-1865
+Releases Source for PySide2
+https://download.qt.io/official_releases/QtForPython/pyside2/
+Clang download
+https://download.qt.io/development_releases/prebuilt/libclang/
+Other dependencies
+https://wiki.qt.io/Install_Qt_5_on_Ubuntu
+More evidence for bug on type traits
+https://bugreports.qt.io/browse/PYSIDE-1012
