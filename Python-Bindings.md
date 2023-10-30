@@ -16,17 +16,23 @@ Setup Clang as advised https://doc.qt.io/qtforpython-6/gettingstarted/linux.html
 
 Install prereq packages in Python env by pip install -r requirements.txt
 
-Notes
+### Notes
 If you encounter private/XXXX.h missing, installed the qtbase*-private-dev packages
+
 If you get rcc missing error, make sure Qt5UITools packages are installed and then ensure the symbolic links being used are set to actual Qt rcc and uic apps
 
+### Links
 Bug found for 5.15.3
 https://bugreports.qt.io/browse/PYSIDE-1865
+
 Releases Source for PySide2
 https://download.qt.io/official_releases/QtForPython/pyside2/
+
 Clang download
 https://download.qt.io/development_releases/prebuilt/libclang/
+
 Other dependencies
 https://wiki.qt.io/Install_Qt_5_on_Ubuntu
+
 More evidence for bug on type traits
 https://bugreports.qt.io/browse/PYSIDE-1012
