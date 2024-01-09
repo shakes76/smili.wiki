@@ -1,13 +1,15 @@
-## Ubuntu 22.04 LTS
-I have added an early version of Python bindings for SMILI, still WIP.
+I have added an early version of Python bindings for SMILI, still WIP. You can access the latest version from topic-python-bindings branch. Stable versions will be merged into topic-qt5 and topic-qt6 branches.
 
+Currently this works only for PySide2, Qt5
+
+## Ubuntu 22.04 LTS
 Getting PySide built to compile Python bindings for SMILI is challenging and is only necessary if you are looking to fix/extend SMILI bindings or learning to add bindings to your own library.
 
 * Build SMILI with Qt5 and VTK 7 from official repo packages by installing cmake-curses-gui, libvtk7-qt-dev, libinsighttoolkit4-dev, qtwebengine5-dev
 
 * Install extra Qt5 libs for pyside2 to avoid private/xxx.h errors: qtbase5-private-dev qtdeclarative5-private-dev
 
-* Setup Python 3.8 or 3.9 environment (Install miniconda or micromamba to create Py 3.8 env) and activate
+* Setup Python 3.8 or 3.9 environment (Install miniconda or micromamba to create Py 3.8 env within 22.04 LTS) and activate. Note that some of the wheels are not available for 3.10+.
 
 * Set the Pyside2 source from releases link below, repo tags and branches have issues with missing pyside2-tools source missing so you want to use the tarball 
 
