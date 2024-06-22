@@ -50,6 +50,12 @@ Consult the VTK documentation: http://www.vtk.org/Wiki/VTK/Configure_and_Build
 * Configure and Generate as no other specific settings are required.
 * Open solution etc. and build making sure the architecture and build type (Release etc.) is consistent throughout.
 
+#### Notes for VS2022 and VTK 8
+* Had to add include below for QPainterPath in vtkQtStringToImage.cxx and vtkQtLabelRenderStrategy.cxx
+```
+#include <QPainterPath>
+```
+
 ### Building SMILI
 See video: https://www.youtube.com/watch?v=JQtg_dR0qVI
 
