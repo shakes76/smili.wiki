@@ -18,6 +18,7 @@ You can use Qt 5.13 if you build the 'topic-qt5' branch.
 ### Building ITK
 See video: https://www.youtube.com/watch?v=gsW-1HpE2nQ
 
+#### Default Approach
 Consult the ITK documentation: http://www.itk.org/Wiki/ITK/Configuring_and_Building
 * Download ITK from itk.org. 
 * Open CMake-GUI and select the source firectory and create a directory for the binaries
@@ -25,6 +26,15 @@ Consult the ITK documentation: http://www.itk.org/Wiki/ITK/Configuring_and_Build
 * Turn BUILD_SHARED_LIBS to ON and testing and examples OFF.
 * Configure and Generate as no other specific settings are required.
 * Open solution etc. and build making sure the architecture and build type (Release etc.) is consistent throughout.
+
+#### Notes for VS2022 and ITK 4.13.2
+* Had to comment out unary_function member in itkImageAlgorithm because it is removed in C++17
+* Had to rename lrintf to opj_lrintf in opj_includes.h from OpenJPEG third party module in ITK
+* Add the const qualifier to struct dircos_comp at gdcmIPPSorter.cxx (line 40-57) to
+```
+  bool operator()( dircos_key const & lhs, dircos_key const & rhs ) const {
+```
+* May need to add /FS flag (if above doesn't work) to CMAKE_CXX_FLAGS in the CMake config when building to avoid the "'const gdcm::dircos_comp' would lose some const-volatile qualifiers" error.
 
 ### Building VTK
 See video: https://www.youtube.com/watch?v=h9IzPHPj37U
