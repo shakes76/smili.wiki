@@ -28,7 +28,7 @@ Consult the ITK documentation: http://www.itk.org/Wiki/ITK/Configuring_and_Build
 * Open solution etc. and build making sure the architecture and build type (Release etc.) is consistent throughout.
 
 #### Notes for VS2022 and ITK 4.13.2
-* Had to comment out unary_function member in itkImageAlgorithm because it is removed in C++17
+* Had to comment out unary_function line in itkImageAlgorithm because it is removed in C++17
 * Had to rename lrintf to opj_lrintf in opj_includes.h from OpenJPEG third party module in ITK
 * Add the const qualifier to struct dircos_comp at gdcmIPPSorter.cxx (line 40-57) to
 ```
