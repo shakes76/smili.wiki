@@ -13,7 +13,7 @@ Windows installers are provided [here](https://github.com/shakes76/smili/release
 ### Get Qt 
 It is best to grab the Qt 4.6 or above binary from the Qt-x64 project of SourceForge (http://sourceforge.net/projects/qtx64/). Or the installer I use, which [I have provided](https://sourceforge.net/projects/smili-project/files/Dependencies/) just in case.
 
-You can use Qt 5.13 if you build the 'topic-qt5' branch.
+You can use Qt 5.13+ if you build the 'topic-qt5' branch and use the online installer from Qt. Select the Archive list in the installer to load available Qt versions, then use 5.15.2 to get the Qt 5 binaries for Windows.
 
 ### Building ITK
 See video: https://www.youtube.com/watch?v=gsW-1HpE2nQ
@@ -67,6 +67,11 @@ See video: https://www.youtube.com/watch?v=JQtg_dR0qVI
 * Set the ZLIB variable manually on Windows, just reuse the ITK ZLIB libraries and headers. Otherwise you'll get the error "zlib.h" not found.
 * Configure and Generate as no other specific settings are required.
 * Open solution etc. and build making sure the architecture and build type (Release etc.) is consistent throughout.
+
+### Running SMILX
+Once you have SMILI built, you can run sMILX from the bin directory of your build type. Copy the ITK and VTK DLLs from their builds, copy the 'load_dependencies.bat' from the SMILI parent directory to the bin directory, startup the Qt terminal for Windows that comes with your Qt install and run this Batch file. It will setup Qt properly for use with sMILX and then you can start the application normally. 
+
+An easier approach can also be just building the installer via NSIS.
 
 ### Building Plugins
 #### DICOM Plugin
