@@ -10,7 +10,8 @@ Before building, see if we have binaries for your operating system [here](https:
 ## Windows
 Windows installers are provided [here](https://github.com/shakes76/smili/releases). For building tutorials, see videos on YouTube found on the SMILI channel: https://www.youtube.com/channel/UCD-hU6IF2qGlz7roexAUj1Q
 
-Ensure you have the latest Windows SDK for your Visual Studio. In VS2022, you can select the SDK by selecting it in the installer or when you modify the install.
+### Visual Studio 2022 (VS2022) Notes
+Ensure you have the latest Windows SDK for your Visual Studio. In VS2022, you can select the SDK by selecting it in the installer or when you modify the install. I had issues with CMake always selecting an older SDK, which had rc.exe missing and caused a 'the specified task executable "rc.exe" could not be run.... too long command' error when building. I had to specify cmake-gui to use the latest one by setting CMAKE_SYSTEM_VERSION=10.0.26100.0 BEFORE configuring using [this page.](https://discourse.cmake.org/t/vs-select-windows-sdk-version/5603/7).
 
 ### Get Qt 
 It is best to grab the Qt 4.6 or above binary from the Qt-x64 project of SourceForge (http://sourceforge.net/projects/qtx64/). Or the installer I use, which [I have provided](https://sourceforge.net/projects/smili-project/files/Dependencies/) just in case.
