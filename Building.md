@@ -40,6 +40,10 @@ Consult the ITK documentation: http://www.itk.org/Wiki/ITK/Configuring_and_Build
 
 #### Notes for VS2022 and ITK 4.13.3
 * Had to remove unary_function inheritance in itkImageAlgorithm because it is removed in C++17
+* Had to fix libtiff error '__ucrt_int_to_float already defined in itktiff' for Windows SDK 10.0.26100.0. Used the [info in this GitHub issue.](https://github.com/InsightSoftwareConsortium/ITK/issues/4820) by modifying Modules\ThirdParty\TIFF\src\itktiff\tif_config.h.in replacing line 461 with
+```
+#  if defined(_MSC_VER) && _MSC_VER < 1900
+```
 
 ### Building VTK
 See video: https://www.youtube.com/watch?v=h9IzPHPj37U
