@@ -8,7 +8,9 @@ Before building, see if we have binaries for your operating system [here](https:
 * To build support for Freesurfer MGH (*.mgh, *.mgz) files and other ITKIO options, ensure ITK is built with MGHIO etc. and turn on BUILD_ITKIO_SUPPORT (as of > v1.0.4)
 
 ## Windows
-Windows installers are provided [here](https://github.com/shakes76/smili/releases). For building tutorials, see videos on youtube found on the SMILI channel: https://www.youtube.com/channel/UCD-hU6IF2qGlz7roexAUj1Q
+Windows installers are provided [here](https://github.com/shakes76/smili/releases). For building tutorials, see videos on YouTube found on the SMILI channel: https://www.youtube.com/channel/UCD-hU6IF2qGlz7roexAUj1Q
+
+Ensure you have the latest Windows SDK for your Visual Studio. In VS2022, you can select the SDK by selecting it in the installer or when you modify the install.
 
 ### Get Qt 
 It is best to grab the Qt 4.6 or above binary from the Qt-x64 project of SourceForge (http://sourceforge.net/projects/qtx64/). Or the installer I use, which [I have provided](https://sourceforge.net/projects/smili-project/files/Dependencies/) just in case.
