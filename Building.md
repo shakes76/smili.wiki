@@ -82,7 +82,10 @@ See video: https://www.youtube.com/watch?v=JQtg_dR0qVI
 ### Running SMILX
 Once you have SMILI built, you can run sMILX from the bin directory of your build type. Copy the ITK and VTK DLLs from their builds, copy the 'load_dependencies.bat' from the SMILI parent directory to the bin directory, startup the Qt terminal for Windows that comes with your Qt install and run this Batch file. It will setup Qt properly for use with sMILX and then you can start the application normally. 
 
-An easier approach can also be just building the installer via NSIS.
+### Installers
+An easier approach can also be just building the installer via NSIS. Install the NSIS framework. CMake will automatically create the PACKAGE project within the VS solution if SMILI is setup and built correctly. One must add the paths to the VTK, QT and SMILI DLLs to the properties of the PACKAGE project under the VC++ Directories Executables section. Then build the PACKAGE project just as any project and BUNDLE FIXUP will create the installer.
+
+Software such as Graphviz, MikTex and TexStudio currently interfere with SMILI packaging via NSIS because they install Qt DLLs into the path causing incorrect Qt4 DLLs to be installed and causing hell. Recommend uninstalling these or remove their references within the PATH variable.
 
 ### Building Plugins
 #### DICOM Plugin
@@ -96,9 +99,6 @@ This plugin requires PythonQt 2.1 or above to be built AND installed.
 
 #### Shape Model Plugin
 This plugin requires VTK 5.8 or 5.10.1 and the SSM source code found [here](https://sourceforge.net/projects/smili-project/files/Plugin%20Supplementaries/SSMPlugin/). Select the CMake option SSM_LOCAL and build SMILI as usual.
-
-### Installers
-Software such as Graphviz, MikTex and TexStudio currently interfere with SMILI packaging via NSIS because they install Qt DLLs into the path causing incorrect Qt4 DLLs to be installed and causing hell. Recommend uninstalling these or remove their references within the PATH variable.
 
 ## Ubuntu 22.04 LTS
 SMILI can be built entirely from the libraries from the official repository. I installed the following packages from a clean install:
