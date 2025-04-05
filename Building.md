@@ -102,9 +102,17 @@ This plugin requires VTK 5.8 or 5.10.1 and the SSM source code found [here](http
 
 ## Ubuntu 22.04 LTS
 SMILI can be built entirely from the libraries from the official repository. I installed the following packages from a clean install:
-* cmake-curses-gui, libvtk7-qt-dev, libinsighttoolkit4-dev, qtwebengine5-dev
+* cmake-curses-gui, libvtk7-qt-dev, libinsighttoolkit4-dev, qtwebengine5-dev. Note that VTK 9.1 also works now.
 
 I then switched to the 'topic-qt5' branch and cmake build as usual.
+
+### Packaging
+I had to modify the shell script (apps/smilx/smilx.sh.in) by adding JVM to the LD_LIBRARY_PATH for Ubuntu 22.04
+```
+fi
+ @SMILX_LD_LIBRARY_PATH@="/usr/lib/jvm/default-java/lib;/usr/lib/jvm/default-java/lib/server;${dirname}/lib:${@SMILX_LD_LIBRARY_PATH@}"
+```
+Then building the Debian package as normal with 'sudo make package'.
 
 ## Ubuntu 18.04 LTS
 Debian packages are provided [here](https://github.com/shakes76/smili/releases). Ubuntu 18.04 no longer ships with VTK 6 with Qt 4, but instead ships with Qt 5. It also ships with a newer GCC that breaks older Qt and VTK libraries. There are two methods for building SMILI with Qt 4 or Qt 5. Use the [following SMILI branch](https://github.com/shakes76/smili/tree/ubuntu-1804) to build for Ubuntu 18.04.
