@@ -2,9 +2,9 @@
 Before building, see if we have binaries for your operating system [here](https://github.com/shakes76/smili/releases).
 
 * You will need CMake to build SMILI installed on your OS. Get it from [cmake.org](https://cmake.org/download/).
-* You will need the Insight Toolkit (ITK) built and/or installed on your OS. ITK 4.6.x or above for the DICOM plugin and vector image support. 
-* You will need Qt 4 Framework. Qt 5 and 6 is only supported experimentally via [this branch](https://github.com/shakes76/smili/tree/topic-qt5).
-* You will need the Visualisation Toolkit (VTK) built and/or installed on your OS. VTK 6.3 is recommended, VTK 7-9 are also supported and VTK 5.8 needed for the SSM plugin.
+* You will need the Insight Toolkit (ITK) built and/or installed on your OS. ITK 4.6.x or above for the DICOM plugin and vector image support. ITK 4.13.3 is reccomended. ITK 5 support is planned.
+* You will need Qt 4 Framework. Qt 5 and 6 are only supported experimentally at the moment via [this branch](https://github.com/shakes76/smili/tree/topic-qt5).
+* You will need the Visualisation Toolkit (VTK) built and/or installed on your OS. VTK 6.3 is recommended, VTK 7, 8 and 9 are also supported and VTK 5.8 needed for the SSM plugin.
 * To build support for Freesurfer MGH (*.mgh, *.mgz) files and other ITKIO options, ensure ITK is built with MGHIO etc. and turn on BUILD_ITKIO_SUPPORT (as of > v1.0.4)
 
 ## Windows
