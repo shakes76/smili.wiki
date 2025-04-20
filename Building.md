@@ -165,4 +165,4 @@ VTK 5 is not provided and needs to be built. Set CMAKE_CXX_FLAGS as -fpermissive
 # MacOSX
 Using Xcode 15.1, SMILI builds with ITK 4.13.3 and VTK 9.4.0 and Qt 6 on topic-qt5 branch. I had issues with Homebrew's VTK package which has HDF5 library problems, so built my own VTK. I used Homebrew's Qt 6. Build on ITK 5 is now supported on the topic-itk5 branch, but this is experimental and untested.
 
-Using Xcode 15.4, currently VTK 9.4.2 or earlier does not build with char_traits error. You will need to use MacOSX version earlier than 15.4 or build VTK from the repository from the master branch. 
+Using Xcode 15.4, currently VTK 9.4.2 or earlier does not build with char_traits error, potentially be fixed with upcoming 9.5.0 (see [here](https://gitlab.kitware.com/vtk/vtk/-/issues/19586)). You will need to use MacOSX version earlier than 15.4 or build VTK from the repository from the master branch. 
