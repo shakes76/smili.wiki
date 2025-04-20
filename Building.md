@@ -1,4 +1,3 @@
-# Building SMILI
 Before building, see if we have binaries for your operating system [here](https://github.com/shakes76/smili/releases).
 
 * You will need CMake to build SMILI installed on your OS. Get it from [cmake.org](https://cmake.org/download/).
@@ -7,7 +6,7 @@ Before building, see if we have binaries for your operating system [here](https:
 * You will need the Visualisation Toolkit (VTK) built and/or installed on your OS. VTK 6.3 is recommended, VTK 7, 8 and 9 are also supported and VTK 5.8 needed for the SSM plugin.
 * To build support for Freesurfer MGH (*.mgh, *.mgz) files and other ITKIO options, ensure ITK is built with MGHIO etc. and turn on BUILD_ITKIO_SUPPORT (as of > v1.0.4)
 
-## Windows
+# Windows
 Windows installers are provided [here](https://github.com/shakes76/smili/releases). For building tutorials, see videos on YouTube found on the SMILI channel: https://www.youtube.com/channel/UCD-hU6IF2qGlz7roexAUj1Q
 
 ### Visual Studio 2022 (VS2022) Notes
@@ -100,7 +99,7 @@ This plugin requires PythonQt 2.1 or above to be built AND installed.
 #### Shape Model Plugin
 This plugin requires VTK 5.8 or 5.10.1 and the SSM source code found [here](https://sourceforge.net/projects/smili-project/files/Plugin%20Supplementaries/SSMPlugin/). Select the CMake option SSM_LOCAL and build SMILI as usual.
 
-## Linux
+# Linux
 Follow instructions for your distro below. Generally, just install CMake, ITK 4.x and VTK 6.x from your distro's repository. The remaining aspects are covered in a video on youtube found on the SMILI channel:
 https://www.youtube.com/channel/UCD-hU6IF2qGlz7roexAUj1Q
 
@@ -162,3 +161,8 @@ RPM packages are provided [here](https://github.com/shakes76/smili/releases). Al
 
 ## Fedora 30
 VTK 5 is not provided and needs to be built. Set CMAKE_CXX_FLAGS as -fpermissive -std=c++98 -DGLX_GLXEXT_LEGACY.
+
+# MacOSX
+Using Xcode 15.1, SMILI builds with ITK 4.13.3 and VTK 9.4.0 and Qt 6 on topic-qt5 branch. I had issues with Homebrew's VTK package which has HDF5 library problems, so built my own VTK. I used Homebrew's Qt 6. Build on ITK 5 is now supported on the topic-itk5 branch, but this is experimental and untested.
+
+Using Xcode 15.4, currently VTK 9.4.2 or earlier does not build with char_traits error. You will need to use MacOSX version earlier than 15.4 or build VTK from the repository from the master branch. 
