@@ -100,6 +100,25 @@ This plugin requires PythonQt 2.1 or above to be built AND installed.
 #### Shape Model Plugin
 This plugin requires VTK 5.8 or 5.10.1 and the SSM source code found [here](https://sourceforge.net/projects/smili-project/files/Plugin%20Supplementaries/SSMPlugin/). Select the CMake option SSM_LOCAL and build SMILI as usual.
 
+## Linux
+Follow instructions for your distro below. Generally, just install CMake, ITK 4.x and VTK 6.x from your distro's repository. The remaining aspects are covered in a video on youtube found on the SMILI channel:
+https://www.youtube.com/channel/UCD-hU6IF2qGlz7roexAUj1Q
+
+### Building SMILI
+* From the SMILI source directory create a build directory, change to it and run CMake Curses GUI
+
+  ```
+  mkdir build
+  cd build
+  ccmake ..
+  ```
+* Select your build environment/compiler with the -G option when you run 'ccmake ..' if you want to use other IDEs like Codeblocks etc.
+* Configure and Generate as no other specific settings are required.
+* Open solution etc. and build making sure the architecture and build type (Release etc.) is consistent throughout.
+
+#### Python Plugin
+This plugin requires PythonQt 2.1 or above to be installed from the repository.
+
 ## Ubuntu 22.04 LTS
 SMILI can be built entirely from the libraries from the official repository. I installed the following packages from a clean install:
 * cmake-curses-gui, libvtk7-qt-dev, libinsighttoolkit4-dev, qtwebengine5-dev. Note that VTK 9.1 also works now.
@@ -143,22 +162,3 @@ RPM packages are provided [here](https://github.com/shakes76/smili/releases). Al
 
 ## Fedora 30
 VTK 5 is not provided and needs to be built. Set CMAKE_CXX_FLAGS as -fpermissive -std=c++98 -DGLX_GLXEXT_LEGACY.
-
-## Linux
-Follow instructions for your distro below. Generally, just install CMake, ITK 4.x and VTK 6.x from your distro's repository. The remaining aspects are covered in a video on youtube found on the SMILI channel:
-https://www.youtube.com/channel/UCD-hU6IF2qGlz7roexAUj1Q
-
-### Building SMILI
-* From the SMILI source directory create a build directory, change to it and run CMake Curses GUI
-
-  ```
-  mkdir build
-  cd build
-  ccmake ..
-  ```
-* Select your build environment/compiler with the -G option when you run 'ccmake ..' if you want to use other IDEs like Codeblocks etc.
-* Configure and Generate as no other specific settings are required.
-* Open solution etc. and build making sure the architecture and build type (Release etc.) is consistent throughout.
-
-#### Python Plugin
-This plugin requires PythonQt 2.1 or above to be installed from the repository.
