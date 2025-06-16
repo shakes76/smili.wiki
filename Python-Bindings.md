@@ -27,7 +27,15 @@ If you encounter private/XXXX.h missing, installed the qtbase*-private-dev packa
 
 If you get rcc missing error, make sure Qt5UITools packages are installed and then ensure the symbolic links being used are set to actual Qt rcc and uic apps
 
-### Links
+## Windows
+(In progress ...)
+* Setup conda env with Python 3.9
+* Install PySide 2 and shiboken2_generator into this env using wheels from Qt Server. The PyPI version misses shiboken2_generator, hence the Qt version. I used the command following https://doc.qt.io/qtforpython-6/shiboken6/gettingstarted.html
+```
+pip install --upgrade --index-url=https://download.qt.io/official_releases/QtForPython/ --trusted-host download.qt.io shiboken2 pyside2 shiboken2_generator
+```
+
+## Links
 Bug found for 5.15.3
 https://bugreports.qt.io/browse/PYSIDE-1865
 
