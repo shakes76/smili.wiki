@@ -34,6 +34,11 @@ If you get rcc missing error, make sure Qt5UITools packages are installed and th
 ```
 pip install --upgrade --index-url=https://download.qt.io/official_releases/QtForPython/ --trusted-host download.qt.io shiboken2 pyside2 shiboken2_generator
 ```
+* Run CMake from this command prompt with the env activated (important!), this will allow CMake to find pyside etc. I had to use full path 
+```
+C:\'Program Files'\CMake\bin\cmake-gui.exe
+```
+* Build SMILI with PYTHON_BINDINGS ON with the activated Python environment
 
 ## Links
 Bug found for 5.15.3
