@@ -38,7 +38,16 @@ pip install --upgrade --index-url=https://download.qt.io/official_releases/QtFor
 ```
 C:\'Program Files'\CMake\bin\cmake-gui.exe
 ```
-* Build SMILI with PYTHON_BINDINGS ON with the activated Python environment
+* Build SMILI with PYTHON_BINDINGS ON with the activated Python environment. Mine successfully found everything, but required a few Configures.
+* Build the solution from the command line with this env activated. I first enabled the VS build env
+```
+C:\'Program Files (x86)'\'Microsoft Visual Studio'\2019\Enterprise\VC\Auxiliary\Build\vcvars64.bat
+```
+Then I used the MSBuild tool from the command line to build the solution after changing to the SMILI build directory.
+```
+C:\Windows\Microsoft.NET\Framework64\v4.0.30319\MSBuild.exe .\SMILI.sln
+```
+I had errors which I have to fix, probably path related.
 
 ## Links
 Bug found for 5.15.3
