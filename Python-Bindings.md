@@ -45,7 +45,7 @@ C:\'Program Files (x86)'\'Microsoft Visual Studio'\2019\Enterprise\VC\Auxiliary\
 ```
 Then I used the MSBuild tool from the command line to build the solution after changing to the SMILI build directory.
 ```
-C:\Windows\Microsoft.NET\Framework64\v4.0.30319\MSBuild.exe .\SMILI.sln
+C:\Windows\Microsoft.NET\Framework64\v4.0.30319\MSBuild.exe .\SMILI.sln /property:Configuration=Release
 ```
 I had errors which I have to fix, probably path related.
 
