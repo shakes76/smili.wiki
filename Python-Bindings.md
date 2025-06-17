@@ -49,6 +49,13 @@ C:\Windows\Microsoft.NET\Framework64\v4.0.30319\MSBuild.exe .\SMILI.sln /propert
 ```
 I had errors which I have to fix, probably path related.
 
+2nd attempt - Using NMake (see Build page)
+After building SMILI using NMake JOM, I did the following:
+* activated the pyside 2 conda env
+* Build SMILI with PYTHON_BINDINGS ON with the activated Python environment. Mine successfully found everything, but required a few Configures.
+* Built in command line by running jom -j 12
+Got errors again, different ones though
+
 ## Links
 Bug found for 5.15.3
 https://bugreports.qt.io/browse/PYSIDE-1865
