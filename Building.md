@@ -99,6 +99,25 @@ This plugin requires PythonQt 2.1 or above to be built AND installed.
 #### Shape Model Plugin
 This plugin requires VTK 5.8 or 5.10.1 and the SSM source code found [here](https://sourceforge.net/projects/smili-project/files/Plugin%20Supplementaries/SSMPlugin/). Select the CMake option SSM_LOCAL and build SMILI as usual.
 
+
+### Using NMake or NMake JOM command line builds
+Sometimes its more convenient to build via the command line. You can do this via the NMake Makefiles or NMake Makefiles JOM option in CMake.
+Basic steps include:
+* Opening the VS 2019 (or whichever VS you're using) `x64 Native Tools Command Prompt for VS 2019' to open the VS build env.
+* (Optional) To enable multi-threaded builds, I used JOM from https://wiki.qt.io/Jom and copied into the VS 2019 VC/bin directory.
+* Running CMake from it
+```
+"C:\Program Files\CMake\bin\cmake-gui.exe"
+```
+* Choose the NMake Makefiles JOM option
+* Configure as normal (see above)
+* Change directory to build directory
+* Build the library
+```
+jom -j 12
+```
+where -j 12 is building across 12 threads.
+
 # Linux
 Follow instructions for your distro below. Generally, just install CMake, ITK 4.x and VTK 6.x from your distro's repository. The remaining aspects are covered in a video on youtube found on the SMILI channel:
 https://www.youtube.com/channel/UCD-hU6IF2qGlz7roexAUj1Q
