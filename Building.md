@@ -82,9 +82,11 @@ See video: https://www.youtube.com/watch?v=JQtg_dR0qVI
 Once you have SMILI built, you can run sMILX from the bin directory of your build type. Copy the ITK and VTK DLLs from their builds, copy the 'load_dependencies.bat' from the SMILI parent directory to the bin directory, startup the Qt terminal for Windows that comes with your Qt install and run this Batch file. It will setup Qt properly for use with sMILX and then you can start the application normally. 
 
 ### Installers
-An easier approach can also be just building the installer via NSIS. Install the NSIS framework. CMake will automatically create the PACKAGE project within the VS solution if SMILI is setup and built correctly. One must add the paths to the VTK, QT and SMILI DLLs to the properties of the PACKAGE project under the VC++ Directories Executables section. Then build the PACKAGE project just as any project and BUNDLE FIXUP will create the installer.
+An easier approach can also be just building the installer via NSIS. Install the NSIS framework. CMake will automatically create the PACKAGE project within the VS SMILI solution if SMILI is setup and built correctly. One must add the paths to the VTK, QT and SMILI DLLs to the properties of the PACKAGE project under the VC++ Directories Executables section. Then build the PACKAGE project just as any project and BUNDLE FIXUP will create the installer.
 
-Software such as Graphviz, MikTex and TexStudio currently interfere with SMILI packaging via NSIS because they install Qt DLLs into the path causing incorrect Qt4 DLLs to be installed and causing hell. Recommend uninstalling these or remove their references within the PATH variable.
+Software such as Graphviz, MikTex and TexStudio currently interfere with SMILI packaging via NSIS because they install Qt DLLs into the path causing incorrect Qt DLLs to be installed and causing hell. Recommend uninstalling these or remove their references within the PATH variable.
+
+The new approach is using Winqtdeploy for the installer to setup Qt and MSVS distributables properly. I had to ensure that the CMake Configuration Type is set to only Release in cmake-gui. It also needs VCINSTALLDIR set to your current VS if you have multiple VS's installed.
 
 ### Building Plugins
 #### DICOM Plugin
