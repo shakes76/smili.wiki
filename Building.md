@@ -184,7 +184,27 @@ RPM packages are provided [here](https://github.com/shakes76/smili/releases). Al
 VTK 5 is not provided and needs to be built. Set CMAKE_CXX_FLAGS as -fpermissive -std=c++98 -DGLX_GLXEXT_LEGACY.
 
 # MacOSX
-Using Xcode 15.1, SMILI builds with ITK 4.13.3 and VTK 9.4.0 and Qt 6 on topic-qt5 branch with no issues. 
+
+## MacPorts
+The easiest approach I found that supported both QtWebEngine and macdeployqt packaging working properly was through Mac Ports
+```
+#Install Qt5 and WebEngine
+sudo port install qt5 qt5-qtwebengine
+
+#Install VTK with Qt5 support via qt5 variant
+sudo port install vtk +qt5
+
+#Install ITK
+sudo port install InsightToolkit4
+```
+I have created a temporary branch called topic-macos that has the changes I needed for CMakefile configs to build the MacOSX packages.
+
+### Various Issues
+Using Xcode 15.1, SMILI builds with ITK 4.13.3 and VTK 9.4.0 and Qt 6 on topic-qt5 branch caused crashes on loading windows. 
+
+Homebrew's Qt5 works with in source builds, but the macdeployqt would not function correctly, not correctly setting up dylibs and packages failed at application startup.
+
+Building my own Qt5 from source was difficult because configure would not let me build QtWebEngine because 'platform not supported'.
 
 Build on ITK 5 is now supported on the topic-itk5 branch, but this is experimental and untested. Had to remove unary_function inheritance in itkImageAlgorithm because it is removed in C++17, same as VS2022 for Windows above.
 
