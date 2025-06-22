@@ -197,7 +197,12 @@ sudo port install vtk +qt5
 #Install ITK
 sudo port install InsightToolkit4
 ```
-I have created a temporary branch called topic-macos that has the changes I needed for CMakefile configs to build the MacOSX packages.
+I have created a temporary branch called topic-macos that has the changes I needed for CMakefile configs to build the MacOSX packages. You then build it with
+```
+sudo make package
+sudo make package
+```
+Yes twice, probably because the current CMake macdeployqt config is sub-optimal
 
 ### Various Issues
 Using Xcode 15.1, SMILI builds with ITK 4.13.3 and VTK 9.4.0 and Qt 6 on topic-qt5 branch caused crashes on loading windows. 
