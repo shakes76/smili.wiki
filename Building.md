@@ -66,6 +66,10 @@ Consult the VTK documentation: http://www.vtk.org/Wiki/VTK/Configure_and_Build
 ```
 No issues in VTK 9
 
+#### FFMPEG (for Animate Plugin)
+I set the env variable `FFMPEG_DIR` after downloading FFMPEG windows build binaries from [Gyan.dev](https://github.com/GyanD/codexffmpeg/releases).
+Set VTK_MODULE_ENABLE_VTK_IOFFMPEG to ON.
+
 ### Building SMILI
 See video: https://www.youtube.com/watch?v=JQtg_dR0qVI
 
