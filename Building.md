@@ -67,8 +67,14 @@ Consult the VTK documentation: http://www.vtk.org/Wiki/VTK/Configure_and_Build
 No issues in VTK 9
 
 #### FFMPEG (for Animate Plugin)
-I set the env variable `FFMPEG_DIR` after downloading FFMPEG windows build binaries from [Gyan.dev](https://github.com/GyanD/codexffmpeg/releases).
-Set VTK_MODULE_ENABLE_VTK_IOFFMPEG to ON. I had to use the latest FindFFMPEG.cmake from [here](https://gitlab.kitware.com/vtk/vtk/blob/650db03dff801f73ef8e04649912ffdf104ac671/CMake/FindFFMPEG.cmake) that uses the `FFMPEG_DIR` environment variable. This was the cleaniest and easiest way, otherwise VTK wouldn't detect my FFMPEG binaries.
+I set my environment variable `FFMPEG_DIR` after downloading FFMPEG windows build binaries from [Gyan.dev](https://github.com/GyanD/codexffmpeg/releases) to the path where I extracted it. VTK IOFFMPEG CMake config seems to have lost the FFMPEG_DIR search capability, see [here](https://gitlab.kitware.com/vtk/vtk/blob/650db03dff801f73ef8e04649912ffdf104ac671/CMake/FindFFMPEG.cmake) that uses the `FFMPEG_DIR` environment variable. I had to add the following lines to the beginning of my IOFFMPEG/CMakeLists.txt file 
+```
+set(FFMPEG_ROOT $ENV{FFMPEG_DIR})
+mark_as_advanced(FFMPEG_ROOT)
+```
+This was the cleaniest and easiest way for VTK 9, otherwise VTK wouldn't detect my FFMPEG binaries.
+
+Set VTK_MODULE_ENABLE_VTK_IOFFMPEG to ON and build as normal. 
 
 ### Building SMILI
 See video: https://www.youtube.com/watch?v=JQtg_dR0qVI
