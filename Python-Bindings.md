@@ -2,6 +2,21 @@ I have added an early version of Python bindings for SMILI, still WIP. You can a
 
 For an example, I used this simple and useful code base: https://github.com/KDAB/KDDockWidgets 
 
+## Arch Linux
+I built SMILI on Arch with the latest branch experimental using VTK 9, ITK 5 and Qt 6. This means I could use PySide6.
+
+* Install pyside6 on Arch
+* Setup python virtual env
+* Installed pyside6 in the python venv with pip
+* Install shiboken-generator (only available via Qt servers)
+```
+pip install \
+    --index-url=https://download.qt.io/official_releases/QtForPython/ \
+    --trusted-host download.qt.io \
+    shiboken6 pyside6 shiboken6_generator
+```
+WIP
+
 ## Ubuntu 22.04 LTS
 Currently this works only for PySide2, Qt 5.15.3 right now. Getting PySide built to compile Python bindings for SMILI is challenging and is only necessary if you are looking to fix/extend SMILI bindings or learning to add bindings to your own library.
 
