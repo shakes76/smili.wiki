@@ -193,6 +193,10 @@ RPM packages are provided [here](https://github.com/shakes76/smili/releases). Al
 ## Fedora 30
 VTK 5 is not provided and needs to be built. Set CMAKE_CXX_FLAGS as -fpermissive -std=c++98 -DGLX_GLXEXT_LEGACY.
 
+## Arch Linux
+I installed the official VTK, ITK and Qt6 libraries using pacman. I then used the topic-itk5 branch of SMILI to build it because the official ITK was version 5, so use this branch for ITKv5 support. Make sure to update your repos with pacman -Syu if you encounter missing .so errors. I had to install additional libraries like imath alembic liblas opencascade pdal libpqxx ospray intel-oneapi-mkl, but this could have been due to not updating my distro.
+
+
 # MacOSX
 
 ## MacPorts
