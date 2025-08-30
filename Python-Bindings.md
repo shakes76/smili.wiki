@@ -1,5 +1,7 @@
 I have added an early version of Python bindings for SMILI, still WIP. You can access the latest version from topic-python-bindings branch. Stable versions will be merged into topic-qt5 and topic-qt6 branches.
 
+For an example, I used this simple and useful code base: https://github.com/KDAB/KDDockWidgets 
+
 ## Ubuntu 22.04 LTS
 Currently this works only for PySide2, Qt 5.15.3 right now. Getting PySide built to compile Python bindings for SMILI is challenging and is only necessary if you are looking to fix/extend SMILI bindings or learning to add bindings to your own library.
 
