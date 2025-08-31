@@ -16,6 +16,7 @@ pip install \
     shiboken6 pyside6 shiboken6_generator
 ```
 * Make sure to match the above packages to your Qt 6 version
+
 WIP
 
 ## Ubuntu 22.04 LTS
@@ -89,6 +90,9 @@ https://wiki.qt.io/Install_Qt_5_on_Ubuntu
 
 More evidence for bug on type traits
 https://bugreports.qt.io/browse/PYSIDE-1012
+
+Walkthrough for getting Python bindings working and common issues
+https://www.eso.org/~ahoffsta/qt_widgets_binding/
 
 Great of example of how to do Python Bindings with PySide2/6
 https://github.com/KDAB/KDDockWidgets
