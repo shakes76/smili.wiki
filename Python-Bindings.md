@@ -5,7 +5,6 @@ For an example, I used this simple and useful code base: https://github.com/KDAB
 ## Arch Linux
 I built SMILI on Arch with the latest branch experimental using VTK 9, ITK 5 and Qt 6. This means I could use PySide6.
 
-* Install pyside6 on Arch
 * Setup python virtual env
 * Installed pyside6 in the python venv with pip
 * Install shiboken-generator (only available via Qt servers)
@@ -16,8 +15,11 @@ pip install \
     shiboken6 pyside6 shiboken6_generator
 ```
 * Make sure to match the above packages to your Qt 6 version
+* Enable the PYTHON_BINDINGS ON to build the bindings
 
-WIP
+The build will be successful if you ensure that CMake config detects PySide and Shiboken properly. Check to ensure that the correct Python env is detected and has the installed PySide and Shiboken. If you get wrapper missing errors and SBK errors, likely the CMake config does match the SMILI classes being built or Shiboken is not setup properly. See https://www.eso.org/~ahoffsta/qt_widgets_binding/ for troubleshooting.
+
+Errors from wrapper missing were because FindPySide and FindShiboken CMake config modules were old and didn't work, thus files weren't being generated at all. I got PySide::Signal errors because pysidesignal.h was not being found. I had SDK...._IDX errors because the XML and global.h files and classes within them were inconsistently being wrapped.
 
 ## Ubuntu 22.04 LTS
 Currently this works only for PySide2, Qt 5.15.3 right now. Getting PySide built to compile Python bindings for SMILI is challenging and is only necessary if you are looking to fix/extend SMILI bindings or learning to add bindings to your own library.
