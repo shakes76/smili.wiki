@@ -15,6 +15,7 @@ pip install \
     --trusted-host download.qt.io \
     shiboken6 pyside6 shiboken6_generator
 ```
+* Make sure to match the above packages to your Qt 6 version
 WIP
 
 ## Ubuntu 22.04 LTS
