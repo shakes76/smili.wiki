@@ -16,10 +16,11 @@ pip install \
 ```
 * Make sure to match the above packages to your Qt 6 version
 * Enable the PYTHON_BINDINGS ON to build the bindings
+* If on the latest version in the topic-python-bindings branch, bindings should work correctly!
 
 The build will be successful if you ensure that CMake config detects PySide and Shiboken properly. Check to ensure that the correct Python env is detected and has the installed PySide and Shiboken. If you get wrapper missing errors and SBK errors, likely the CMake config does match the SMILI classes being built or Shiboken is not setup properly. See https://www.eso.org/~ahoffsta/qt_widgets_binding/ for troubleshooting.
 
-Errors from wrapper missing were because FindPySide and FindShiboken CMake config modules were old and didn't work, thus files weren't being generated at all. I got PySide::Signal errors because pysidesignal.h was not being found. I had SDK...._IDX errors because the XML and global.h files and classes within them were inconsistently being wrapped.
+Errors from wrapper missing were because FindPySide and FindShiboken CMake config modules were old and didn't work, thus files weren't being generated at all. This has been fixed in the SMILI source in the topic-python-bindings branch and should work correctly now. I got PySide::Signal errors because pysidesignal.h was not being found. I had SDK...._IDX errors because the XML and global.h files and classes within them were inconsistently being wrapped.
 
 ## Ubuntu 22.04 LTS
 Currently this works only for PySide2, Qt 5.15.3 right now. Getting PySide built to compile Python bindings for SMILI is challenging and is only necessary if you are looking to fix/extend SMILI bindings or learning to add bindings to your own library.
