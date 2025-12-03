@@ -149,6 +149,16 @@ https://www.youtube.com/channel/UCD-hU6IF2qGlz7roexAUj1Q
 #### Python Plugin
 This plugin requires PythonQt 2.1 or above to be installed from the repository.
 
+## Ubuntu 24.04 LTS
+Simply install the VTK 9, Qt 5 and ITK 5 libraries from the repository.
+
+I did so with the following commands for the experimental branch for SMILI:
+```
+sudo apt-get install vtk9 libvtk9-qt-dev #VTK and Qt
+sudo apt-get install libqt5webenginewidgets5 libqt5webkit5-dev qtwebengine5-dev # Qt WebEngine stuff
+sudo apt-get install libinsighttoolkit5-dev #ITK
+```
+
 ## Ubuntu 22.04 LTS
 SMILI can be built entirely from the libraries from the official repository. I installed the following packages from a clean install:
 * cmake-curses-gui, libvtk7-qt-dev, libinsighttoolkit4-dev, qtwebengine5-dev. Note that VTK 9.1 also works now.
