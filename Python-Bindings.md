@@ -33,7 +33,7 @@ Errors from wrapper missing were because FindPySide and FindShiboken CMake confi
 * Install prereq packages in the Python env by pip install -r requirements.txt
 * Build PySide2 wheels from source using Python rather than CMake, I did:
 ```
-python setup.py build --parallel=16 --no-examples --ignore-git
+python setup.py install --parallel=16 --no-examples --ignore-git
 ```
 Note that no-examples is important as I had RCC not found errors but this only occurred in the examples and not the main libraries.
 * Install the wheels into the Python env, should be done by the step above
