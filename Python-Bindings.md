@@ -28,10 +28,15 @@ Errors from wrapper missing were because FindPySide and FindShiboken CMake confi
 * Install extra Qt5 libs for pyside2 to avoid private/xxx.h errors: qtbase5-private-dev qtdeclarative5-private-dev
 * Downloaded PySide2 source for this version from https://download.qt.io/official_releases/QtForPython/pyside2/
 * Made sure I had older Python < 3.10 via deadsnakes PPA of Python versions for Ubuntu: https://launchpad.net/%7Edeadsnakes/+archive/ubuntu/ppa OR use Micromamba/Miniconda etc.
-* Set up Python environment for older Python and PySide2 to be installed in.
+* Set up Python environment for older Python and PySide2 to be installed in and activate it.
 * Install clang 15 (IMPORTANT PySide2 only supports clang <= 15 apparently, see [here](https://forum.qt.io/topic/163210/building-python-pyside2-for-almalinux-9/8)) from the repository. If you use clang-15, make sure to install libclang-15-dev as well otherwise you'll get clang-c/index.h not found errors. If you use clang > 15, you will get ‘DragMove’ is not a member of ‘QOpenGLShader’ error as the code generated will have these errors.
 * Install prereq packages in the Python env by pip install -r requirements.txt
-* Built PySide2 from source.
+* Build PySide2 wheels from source using Python rather than CMake, I did:
+```
+python setup.py build --parallel=16 --build-type=pyside2 --no-examples --ignore-git
+```
+Note that no-examples is important as I had RCC not found errors but this only occurred in the examples and not the main libraries.
+* Install the wheels into the Python env, should be done by the step above
 
 ## Ubuntu 22.04 LTS
 Currently this works only for PySide2, Qt 5.15.3 right now. Getting PySide built to compile Python bindings for SMILI is challenging and is only necessary if you are looking to fix/extend SMILI bindings or learning to add bindings to your own library.
