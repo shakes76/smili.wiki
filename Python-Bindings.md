@@ -29,7 +29,7 @@ Errors from wrapper missing were because FindPySide and FindShiboken CMake confi
 * Downloaded PySide2 source for this version from https://download.qt.io/official_releases/QtForPython/pyside2/
 * Made sure I had older Python < 3.10 via deadsnakes PPA of Python versions for Ubuntu: https://launchpad.net/%7Edeadsnakes/+archive/ubuntu/ppa OR use Micromamba/Miniconda etc.
 * Set up Python environment for older Python and PySide2 to be installed in.
-* Install clang from the repository. If you use clang-17, make sure to install libclang-17-dev as well otherwise you'll get clang-c/index.h not found errors.
+* Install clang 15 (IMPORTANT PySide2 only supports clang <= 15 apparently, see [here](https://forum.qt.io/topic/163210/building-python-pyside2-for-almalinux-9/8)) from the repository. If you use clang-15, make sure to install libclang-15-dev as well otherwise you'll get clang-c/index.h not found errors. If you use clang > 15, you will get ‘DragMove’ is not a member of ‘QOpenGLShader’ error as the code generated will have these errors.
 * Built PySide2 from source.
 
 ## Ubuntu 22.04 LTS
