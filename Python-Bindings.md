@@ -24,8 +24,9 @@ Errors from wrapper missing were because FindPySide and FindShiboken CMake confi
 
 ## Ubuntu 24.04 LTS
 (In progress ...)
-* Used the Qt from the official repository, which was version 5.15.13.
-* Downloaded PySide2 source from https://download.qt.io/official_releases/QtForPython/pyside2/
+* Used the Qt from the official repository for building SMILI, which was version 5.15.13.
+* Install extra Qt5 libs for pyside2 to avoid private/xxx.h errors: qtbase5-private-dev qtdeclarative5-private-dev
+* Downloaded PySide2 source for this version from https://download.qt.io/official_releases/QtForPython/pyside2/
 * Made sure I had older Python < 3.10 via deadsnakes PPA of Python versions for Ubuntu: https://launchpad.net/%7Edeadsnakes/+archive/ubuntu/ppa OR use Micromamba/Miniconda etc.
 * Set up Python environment for older Python and PySide2 to be installed in.
 * Built PySide2 from source.
