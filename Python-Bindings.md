@@ -22,6 +22,14 @@ The build will be successful if you ensure that CMake config detects PySide and 
 
 Errors from wrapper missing were because FindPySide and FindShiboken CMake config modules were old and didn't work, thus files weren't being generated at all. This has been fixed in the SMILI source in the topic-python-bindings branch and should work correctly now. I got PySide::Signal errors because pysidesignal.h was not being found. I had SDK...._IDX errors because the XML and global.h files and classes within them were inconsistently being wrapped.
 
+## Ubuntu 24.04 LTS
+(In progress ...)
+* Used the Qt from the official repository, which was version 5.15.13.
+* Downloaded PySide2 source from https://download.qt.io/official_releases/QtForPython/pyside2/
+* Made sure I had older Python < 3.10 via deadsnakes PPA of Python versions for Ubuntu: https://launchpad.net/%7Edeadsnakes/+archive/ubuntu/ppa OR use Micromamba/Miniconda etc.
+* Set up Python environment for older Python and PySide2 to be installed in.
+* Built PySide2 from source.
+
 ## Ubuntu 22.04 LTS
 Currently this works only for PySide2, Qt 5.15.3 right now. Getting PySide built to compile Python bindings for SMILI is challenging and is only necessary if you are looking to fix/extend SMILI bindings or learning to add bindings to your own library.
 
