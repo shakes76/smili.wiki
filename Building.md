@@ -150,6 +150,7 @@ https://www.youtube.com/channel/UCD-hU6IF2qGlz7roexAUj1Q
 This plugin requires PythonQt 2.1 or above to be installed from the repository.
 
 ## Ubuntu 24.04 LTS
+### Qt 5
 Simply install the VTK 9, Qt 5 and ITK 5 libraries from the repository.
 
 I did so with the following commands for the experimental branch for SMILI:
@@ -159,8 +160,14 @@ sudo apt-get install libqt5webenginewidgets5 libqt5webkit5-dev qtwebengine5-dev 
 sudo apt-get install libinsighttoolkit5-dev #ITK
 ```
 
+### Qt 6
+* Install Qt 6
+```
+sudo apt-get install qt6-base-dev qt6-3d-dev qt6-webengine-dev qt6-base-private-dev qt6-webengine-private-dev qt6-wayland-dev
+```
+* Build VTK with Qt 6 enabled from source (only VTK with Qt 5 is available from the repository)
+
 ## Ubuntu 22.04 LTS
-### Qt 5
 SMILI can be built entirely from the libraries from the official repository. I installed the following packages from a clean install:
 * cmake-curses-gui, libvtk7-qt-dev, libinsighttoolkit4-dev, qtwebengine5-dev. Note that VTK 9.1 also works now.
 
@@ -173,13 +180,6 @@ fi
  @SMILX_LD_LIBRARY_PATH@="/usr/lib/jvm/default-java/lib;/usr/lib/jvm/default-java/lib/server;${dirname}/lib:${@SMILX_LD_LIBRARY_PATH@}"
 ```
 Then building the Debian package as normal with 'sudo make package'.
-
-### Qt 6
-* Install Qt 6
-```
-sudo apt-get install qt6-base-dev qt6-3d-dev qt6-webengine-dev qt6-base-private-dev qt6-webengine-private-dev qt6-wayland-dev
-```
-* Build VTK with Qt 6 enabled from source (only VTK with Qt 5 is available from the repository)
 
 ## Ubuntu 18.04 LTS
 Debian packages are provided [here](https://github.com/shakes76/smili/releases). Ubuntu 18.04 no longer ships with VTK 6 with Qt 4, but instead ships with Qt 5. It also ships with a newer GCC that breaks older Qt and VTK libraries. There are two methods for building SMILI with Qt 4 or Qt 5. Use the [following SMILI branch](https://github.com/shakes76/smili/tree/ubuntu-1804) to build for Ubuntu 18.04.
