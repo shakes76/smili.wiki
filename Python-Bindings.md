@@ -23,7 +23,7 @@ The build will be successful if you ensure that CMake config detects PySide and 
 Errors from wrapper missing were because FindPySide and FindShiboken CMake config modules were old and didn't work, thus files weren't being generated at all. This has been fixed in the SMILI source in the topic-python-bindings branch and should work correctly now. I got PySide::Signal errors because pysidesignal.h was not being found. I had SDK...._IDX errors because the XML and global.h files and classes within them were inconsistently being wrapped.
 
 ## Ubuntu 24.04 LTS
-(In progress ...)
+Confirmed Works
 * Used the Qt from the official repository for building SMILI, which was version 5.15.13.
 * Install extra Qt5 libs for pyside2 to avoid private/xxx.h errors: qtbase5-private-dev qtdeclarative5-private-dev
 * Downloaded PySide2 source for this version from https://download.qt.io/official_releases/QtForPython/pyside2/
@@ -37,6 +37,9 @@ python setup.py install --parallel=16 --no-examples --ignore-git
 ```
 Note that no-examples is important as I had RCC not found errors but this only occurred in the examples and not the main libraries.
 * Install the wheels into the Python env, should be done by the step above
+* Build SMILI with PYTHON_BINDINGS ON with the activated Python environment
+* Install PySMILI into the current env
+* To run the test scripts found in the 'python' directory, you might need to set the 'Python3_ROOT_DIR' for your venv in the CMake config.
 
 ## Ubuntu 22.04 LTS
 Currently this works only for PySide2, Qt 5.15.3 right now. Getting PySide built to compile Python bindings for SMILI is challenging and is only necessary if you are looking to fix/extend SMILI bindings or learning to add bindings to your own library.
