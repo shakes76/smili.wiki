@@ -165,7 +165,7 @@ sudo apt-get install libinsighttoolkit5-dev #ITK
 ```
 sudo apt-get install qt6-base-dev qt6-3d-dev qt6-webengine-dev qt6-base-private-dev qt6-webengine-private-dev qt6-wayland-dev
 ```
-* Build VTK with Qt 6 enabled from source (only VTK with Qt 5 is available from the repository)
+* Build VTK with Qt 6 enabled from source (only VTK with Qt 5 is available from the repository). I got Qt6Quick CMake errors so I disabled its GUI Support option in CMake (setting it to DONT WANT).
 
 ## Ubuntu 22.04 LTS
 SMILI can be built entirely from the libraries from the official repository. I installed the following packages from a clean install:
