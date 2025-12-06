@@ -111,7 +111,6 @@ This plugin requires PythonQt 2.1 or above to be built AND installed.
 #### Shape Model Plugin
 This plugin requires VTK 5.8 or 5.10.1 and the SSM source code found [here](https://sourceforge.net/projects/smili-project/files/Plugin%20Supplementaries/SSMPlugin/). Select the CMake option SSM_LOCAL and build SMILI as usual.
 
-
 ### Using NMake or NMake JOM command line builds
 Sometimes its more convenient to build via the command line. You can do this via the NMake Makefiles or NMake Makefiles JOM option in CMake.
 Basic steps include:
@@ -129,6 +128,7 @@ Basic steps include:
 jom -j 12
 ```
 where -j 12 is building across 12 threads.
+
 
 # Linux
 Follow instructions for your distro below. Generally, just install CMake, ITK 4.x and VTK 6.x from your distro's repository. The remaining aspects are covered in a video on youtube found on the SMILI channel:
@@ -160,6 +160,7 @@ sudo apt-get install libinsighttoolkit5-dev #ITK
 ```
 
 ## Ubuntu 22.04 LTS
+### Qt 5
 SMILI can be built entirely from the libraries from the official repository. I installed the following packages from a clean install:
 * cmake-curses-gui, libvtk7-qt-dev, libinsighttoolkit4-dev, qtwebengine5-dev. Note that VTK 9.1 also works now.
 
@@ -172,6 +173,13 @@ fi
  @SMILX_LD_LIBRARY_PATH@="/usr/lib/jvm/default-java/lib;/usr/lib/jvm/default-java/lib/server;${dirname}/lib:${@SMILX_LD_LIBRARY_PATH@}"
 ```
 Then building the Debian package as normal with 'sudo make package'.
+
+### Qt 6
+* Install Qt 6
+```
+sudo apt-get install qt6-base-dev qt6-3d-dev qt6-webengine-dev qt6-base-private-dev qt6-webengine-private-dev qt6-wayland-dev
+```
+* Build VTK with Qt 6 enabled from source (only VTK with Qt 5 is available from the repository)
 
 ## Ubuntu 18.04 LTS
 Debian packages are provided [here](https://github.com/shakes76/smili/releases). Ubuntu 18.04 no longer ships with VTK 6 with Qt 4, but instead ships with Qt 5. It also ships with a newer GCC that breaks older Qt and VTK libraries. There are two methods for building SMILI with Qt 4 or Qt 5. Use the [following SMILI branch](https://github.com/shakes76/smili/tree/ubuntu-1804) to build for Ubuntu 18.04.
