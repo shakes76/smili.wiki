@@ -151,7 +151,7 @@ This plugin requires PythonQt 2.1 or above to be installed from the repository.
 
 ## Ubuntu 24.04 LTS
 ### Qt 5
-Simply install the VTK 9, Qt 5 and ITK 5 libraries from the repository.
+Simply install the VTK 9, Qt 5 and ITK 5 libraries from the repository then build SMILI.
 
 I did so with the following commands for the experimental branch for SMILI:
 ```
@@ -161,11 +161,13 @@ sudo apt-get install libinsighttoolkit5-dev #ITK
 ```
 
 ### Qt 6
-* Install Qt 6
+VTK Qt 6 version is not available in the repository, so we have to do it ourselves. Then build SMILI as normal.
+
+* Install Qt 6 from the repository
 ```
 sudo apt-get install qt6-base-dev qt6-3d-dev qt6-webengine-dev qt6-base-private-dev qt6-webengine-private-dev qt6-wayland-dev
 ```
-* Install Qt6 QML/Quick WebEngine requirements for VTK and SMILI
+* Install Qt6 QML/Quick WebEngine requirements for VTK and SMILI (Important, otherwise you'll get a Qt6Quick error in CMake)
 ```
 sudo apt-get install qml6-module-qtwebengine qml6-module-qtwebengine-controlsdelegates
 ```
