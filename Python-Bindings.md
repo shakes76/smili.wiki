@@ -2,6 +2,12 @@ I have added an early version of Python bindings for SMILI, still WIP. You can a
 
 For an example, I used this simple and useful code base: https://github.com/KDAB/KDDockWidgets 
 
+**IMPORTANT: Qt 6 and PySide6 is highly recommended because PySide2 is no longer supported and has limited Numpy conversion support.**
+
+# Qt 6 and PySide 6
+## Ubuntu 24.04
+
+
 ## Arch Linux
 I built SMILI on Arch with the latest branch experimental using VTK 9, ITK 5 and Qt 6. This means I could use PySide6.
 
@@ -22,6 +28,7 @@ The build will be successful if you ensure that CMake config detects PySide and 
 
 Errors from wrapper missing were because FindPySide and FindShiboken CMake config modules were old and didn't work, thus files weren't being generated at all. This has been fixed in the SMILI source in the topic-python-bindings branch and should work correctly now. I got PySide::Signal errors because pysidesignal.h was not being found. I had SDK...._IDX errors because the XML and global.h files and classes within them were inconsistently being wrapped.
 
+# Qt 5 and PySide2
 ## Ubuntu 24.04 LTS
 Confirmed Works
 * Used the Qt from the official repository for building SMILI, which was version 5.15.13.
