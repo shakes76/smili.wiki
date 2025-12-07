@@ -4,9 +4,18 @@ For an example, I used this simple and useful code base: https://github.com/KDAB
 
 **IMPORTANT: Qt 6 and PySide6 is highly recommended because PySide2 is no longer supported and has limited Numpy conversion support.**
 
-# Qt 6 and PySide 6
+# Qt 6 and PySide 6 (Recommended)
 ## Ubuntu 24.04
-
+(In progress ...)
+You can follow the official instructions to get the wheels: https://doc.qt.io/qtforpython-6/shiboken6/gettingstarted.html
+* Create the pyside6 venv
+* Install PySide6, Shiboken6 and Shiboken Generator as per official instructions making sure to match the Qt version of SMILI to this version of PySide6 etc. I had Qt 6.4.2 via the official Ubuntu repository, this meant I had to use Python < 3.12 and the following 
+```
+pip install \
+    --index-url=https://download.qt.io/official_releases/QtForPython/ \
+    --trusted-host download.qt.io \
+    shiboken6==6.4.2 pyside6==6.4.2 shiboken6_generator==6.4.2
+```
 
 ## Arch Linux
 I built SMILI on Arch with the latest branch experimental using VTK 9, ITK 5 and Qt 6. This means I could use PySide6.
