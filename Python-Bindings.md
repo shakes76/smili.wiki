@@ -8,6 +8,17 @@ For an example, I used this simple and useful code base: https://github.com/KDAB
 ## Ubuntu 24.04
 (In progress ...)
 
+### Qt Official Binaries
+Using the Qt installer, I installed Qt 6.9.3 making sure to install the Qt WebEngine additional package. I did this via a custom install and checking the relevant sections to install.
+I followed the PySide6 build instructions: 
+* Get the source and select the matching branch, in this case 6.9.3 following https://doc.qt.io/qtforpython-6.9/building_from_source/linux.html#getting-the-source
+* Created the PySide6 venv, this meant I had to use Python < 3.12. You can get older Python versions via Deadsnakes PPA https://launchpad.net/%7Edeadsnakes/+archive/ubuntu/ppa
+* Building PySide6 using https://doc.qt.io/qtforpython-6.9/building_from_source/linux.html#building-and-installing-setuptools
+```
+python setup.py install --ignore-git --parallel=12 --qtpaths=/home/shakes/Qt/6.9.3/gcc_64/bin/qtpaths
+```
+
+### Repository Binaries Attempt (PySide6 compile difficulties)
 You can follow the official instructions to get the wheels: https://doc.qt.io/qtforpython-6/shiboken6/gettingstarted.html
 * Create the pyside6 venv, I had Qt 6.4.2 via the official Ubuntu repository, this meant I had to use Python < 3.12. You can get older Python versions via Deadsnakes PPA https://launchpad.net/%7Edeadsnakes/+archive/ubuntu/ppa
 * Install PySide6, Shiboken6 and Shiboken Generator as per official instructions making sure to match the Qt version of SMILI to this version of PySide6 etc. 
