@@ -7,9 +7,10 @@ For an example, I used this simple and useful code base: https://github.com/KDAB
 # Qt 6 and PySide 6 (Recommended)
 ## Ubuntu 24.04
 (In progress ...)
+
 You can follow the official instructions to get the wheels: https://doc.qt.io/qtforpython-6/shiboken6/gettingstarted.html
-* Create the pyside6 venv
-* Install PySide6, Shiboken6 and Shiboken Generator as per official instructions making sure to match the Qt version of SMILI to this version of PySide6 etc. I had Qt 6.4.2 via the official Ubuntu repository, this meant I had to use Python < 3.12 and the following 
+* Create the pyside6 venv, I had Qt 6.4.2 via the official Ubuntu repository, this meant I had to use Python < 3.12. You can get older Python versions via Deadsnakes PPA https://launchpad.net/%7Edeadsnakes/+archive/ubuntu/ppa
+* Install PySide6, Shiboken6 and Shiboken Generator as per official instructions making sure to match the Qt version of SMILI to this version of PySide6 etc. 
 ```
 pip install \
     --index-url=https://download.qt.io/official_releases/QtForPython/ \
