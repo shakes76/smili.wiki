@@ -8,7 +8,7 @@ For an example, I used this simple and useful code base: https://github.com/KDAB
 ## Ubuntu 24.04
 (In progress ...)
 
-### Qt Official Binaries
+### Qt Official Binaries (Recommended)
 Using the Qt installer, I installed Qt 6.9.3 making sure to install the Qt WebEngine additional package. I did this via a custom install and checking the relevant sections to install.
 I followed the PySide6 build instructions: 
 * Get the source and select the matching branch, in this case 6.9.3 following https://doc.qt.io/qtforpython-6.9/building_from_source/linux.html#getting-the-source
