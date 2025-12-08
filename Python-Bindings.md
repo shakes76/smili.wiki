@@ -5,8 +5,9 @@ For an example, I used this simple and useful code base: https://github.com/KDAB
 **IMPORTANT: Qt 6 and PySide6 is highly recommended because PySide2 is no longer supported and has limited Numpy conversion support.**
 
 # Qt 6 and PySide 6 (Recommended)
+If you do build ITK yourself, make sure to install it (locally via the CMAKE_INSTALL_PREFIX). Seems CMake sometimes messes up VNL includes especially for vnl/vnl_vector_fixed.h.
+
 ## Ubuntu 24.04
-(In progress ...)
 
 ### Qt Official Binaries (Recommended)
 Using the Qt installer, I installed Qt 6.9.3 making sure to install the Qt WebEngine additional package. I did this via a custom install and checking the relevant sections to install.
