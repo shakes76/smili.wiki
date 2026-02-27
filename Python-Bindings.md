@@ -6,6 +6,18 @@ For an example, I used this simple and useful code base: https://github.com/KDAB
 
 # Qt 6 and PySide 6 (Recommended)
 
+## Windows 
+* Get VS 2022 [here](https://aka.ms/vs/17/release/vs_community.exe), may work for a newer version. I used VS 2022 because Qt 6.9.3 had its binaries. 
+* Make sure to install the clang compiler in custom install/addons in VS 2022
+* Installed Qt 6.9.3 with optional extension Webkit
+* Built ITK
+* Built VTK 9 with Qt support
+* Build SMILI with Python Bindings
+
+I had issues with CMake command not running because shiboken command string was too long. So I had to edit the PySMILI_include_paths in the CMakeLists for PySMILI.
+
+If you have trouble, try using the NMake generator instead of the solution generator and you'll get more verbose output in the terminal. You can also use the NMake JOM for parallel build from [here](https://download.qt.io/official_releases/jom/).
+
 ## Ubuntu 24.04
 For some reason, Qt 5 is a dependency for ITK libs for ITK in the repository, so for Qt 6 I built ITK myself. If you do build ITK yourself, make sure to install it (locally via the CMAKE_INSTALL_PREFIX). Seems CMake sometimes messes up VNL includes especially for vnl/vnl_vector_fixed.h.
 
