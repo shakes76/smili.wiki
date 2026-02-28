@@ -17,7 +17,9 @@ For an example, I used this simple and useful code base: https://github.com/KDAB
 ``` pip install --index-url=https://download.qt.io/official_releases/QtForPython/ --trusted-host download.qt.io shiboken6==6.9.3 pyside6==6.9.3 shiboken6_generator==6.9.3 ```
 * Build SMILI with Python Bindings
 
-I had issues with CMake command not running because shiboken6 command string was too long. I had to fix the repetitions in the include dirs in ITK and VTK manually in the CMake config of PySMILI. I also had `byte is ambiguous' and std:: errors from the Windows SDK, so had to fix SMILI to not use '''using namespace std''', see commit 
+I had issues with CMake command not running because shiboken6 command string was too long. It kept giving 'The system cannot execute the specified program' errors during the build. I had to fix the repetitions in the include dirs in ITK and VTK manually in the CMake config of PySMILI to shrink the paths so that it would fit. 
+
+I also had `byte is ambiguous' and std:: errors from the Windows SDK, so had to fix SMILI to not use '''using namespace std''' within milxQt library to fix it, see commit 
 ```
 7fc54e1 ("Fixes for Python bindings under Windows VS 2022 Qt 6.9.3 Fixed STL namesspace not being properly used Fixed milxQt MOCS not being properly compiles into bindings Updated CMake config to fix binding compilation", 2026-02-28)
 ```
