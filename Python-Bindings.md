@@ -8,11 +8,13 @@ For an example, I used this simple and useful code base: https://github.com/KDAB
 
 ## Windows 
 * Get VS 2022 [here](https://aka.ms/vs/17/release/vs_community.exe), may work for a newer version. I used VS 2022 because Qt 6.9.3 had its binaries. 
-* Make sure to install the clang compiler in custom install/addons in VS 2022
+* ~~Make sure to install the clang compiler in custom install/addons in VS 2022~~. Download Qt clang used for the Shiboken wheel from [here](https://download.qt.io/development_releases/prebuilt/libclang/) (6.10 uses v21, 6.9 uses v20) and set the LLVM_INSTALL_DIR environment variable to the extracted path of these binaries.
 * Installed Qt 6.9.3 with optional extension Webkit
 * Built ITK
 * Built VTK 9 with Qt support
 * Build SMILI with Python Bindings
+* Setup python environment and install Pyside6 etc. I used the command to get to match 6.9.3:
+``` pip install --index-url=https://download.qt.io/official_releases/QtForPython/ --trusted-host download.qt.io shiboken6==6.9.3 pyside6==6.9.3 shiboken6_generator==6.9.3 ```
 
 I had issues with CMake command not running because shiboken command string was too long. So I had to edit the PySMILI_include_paths in the CMakeLists for PySMILI.
 
@@ -159,3 +161,6 @@ https://www.eso.org/~ahoffsta/qt_widgets_binding/
 
 Great of example of how to do Python Bindings with PySide2/6
 https://github.com/KDAB/KDDockWidgets
+***
+
+***
