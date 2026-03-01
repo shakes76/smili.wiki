@@ -10,12 +10,11 @@ For an example, I used this simple and useful code base: https://github.com/KDAB
 * Get VS 2022 [here](https://aka.ms/vs/17/release/vs_community.exe), may work for a newer version.
 
 ### Qt 6.10.2
-Use this version rather than 6.9.3 because Shiboken Tools are supposed to be better. More Updates soon.
-
-* Download Qt clang used for the Shiboken wheel from [here](https://download.qt.io/development_releases/prebuilt/libclang/) (6.10 ~~uses v21~~, 6.9 uses v20) and set the LLVM_INSTALL_DIR environment variable to the extracted path of these binaries.
+Use this version rather than 6.9.3 because Shiboken Tools are supposed to be better. Support for it is currently provided in topic-python-bindings branch. I followed the steps below:
+* Download Qt clang used for the Shiboken wheel from [here](https://download.qt.io/development_releases/prebuilt/libclang/) (6.10 & 6.9 uses v20) and set the LLVM_INSTALL_DIR environment variable to the extracted path of these binaries. If you get errors for "undeclared identifier '__builtin_ia32" etc., you are using the wrong Clang for the Shiboken wheels installed.
 * Installed Qt 6.10.2 with optional extension Webkit
 * Built ITK 5
-* Built VTK 9 with Qt support
+* Built VTK 9.6+ with Qt support
 * Build SMILI with NO Python Bindings
 * Setup python environment and install Pyside6 etc. to match your Qt install version. I used the command to get to match 6.9.3:
 ``` pip install --index-url=https://download.qt.io/official_releases/QtForPython/ --trusted-host download.qt.io shiboken6 pyside6 shiboken6_generator ```
