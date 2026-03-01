@@ -7,8 +7,23 @@ For an example, I used this simple and useful code base: https://github.com/KDAB
 # Qt 6 and PySide 6 (Recommended)
 
 ## Windows 
-* Get VS 2022 [here](https://aka.ms/vs/17/release/vs_community.exe), may work for a newer version. I used VS 2022 because Qt 6.9.3 had its binaries. 
-* ~~Make sure to install the clang compiler in custom install/addons in VS 2022~~. Download Qt clang used for the Shiboken wheel from [here](https://download.qt.io/development_releases/prebuilt/libclang/) (6.10 uses v21, 6.9 uses v20) and set the LLVM_INSTALL_DIR environment variable to the extracted path of these binaries.
+* Get VS 2022 [here](https://aka.ms/vs/17/release/vs_community.exe), may work for a newer version.
+
+### Qt 6.10.2
+Use this version rather than 6.9.3 because Shiboken Tools are supposed to be better. More Updates soon.
+
+* Download Qt clang used for the Shiboken wheel from [here](https://download.qt.io/development_releases/prebuilt/libclang/) (6.10 ~~uses v21~~, 6.9 uses v20) and set the LLVM_INSTALL_DIR environment variable to the extracted path of these binaries.
+* Installed Qt 6.10.2 with optional extension Webkit
+* Built ITK 5
+* Built VTK 9 with Qt support
+* Build SMILI with NO Python Bindings
+* Setup python environment and install Pyside6 etc. to match your Qt install version. I used the command to get to match 6.9.3:
+``` pip install --index-url=https://download.qt.io/official_releases/QtForPython/ --trusted-host download.qt.io shiboken6 pyside6 shiboken6_generator ```
+* Build SMILI with Python Bindings
+
+### Qt 6.9.3 (Unsuccessful on Windows, works OK on Linux)
+* I used VS 2022 because Qt 6.9.3 had its binaries. 
+* ~~Make sure to install the clang compiler in custom install/addons in VS 2022~~. Download Qt clang used for the Shiboken wheel from [here](https://download.qt.io/development_releases/prebuilt/libclang/) (6.10 ~~uses v21~~, 6.9 uses v20) and set the LLVM_INSTALL_DIR environment variable to the extracted path of these binaries.
 * Installed Qt 6.9.3 with optional extension Webkit
 * Built ITK 5
 * Built VTK 9 with Qt support
