@@ -7,6 +7,8 @@ For an example, I used this simple and useful code base: https://github.com/KDAB
 # Qt 6 and PySide 6 (Recommended)
 
 ## Windows 
+**Note: Some difficulties have been encountered on Windows in ensuring the classes show up in the Python module, I suspect its to do with DLLs as the Linux version is fine.**
+
 * Get VS 2022 [here](https://aka.ms/vs/17/release/vs_community.exe), may work for a newer version.
 
 ### Qt 6.10.2
