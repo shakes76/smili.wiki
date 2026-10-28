@@ -5,7 +5,7 @@ Initial thoughts on a roadmap for SMILI development.
 1. Deep learning support
 2. 3D Fourier visualization support
 
-## 2026
+## 2024-2026
 1. Gemini Review and updates for Qt 6 and VTK 9 support
 2. Python bindings
 3. Numpy support
