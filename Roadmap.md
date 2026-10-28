@@ -1,6 +1,18 @@
 # Roadmap
 Initial thoughts on a roadmap for SMILI development.
 
+## 2027
+1. Deep learning support
+2. 3D Fourier visualization support
+
+## 2026
+1. Gemini Review and updates for Qt 6 and VTK 9 support
+2. Python bindings
+3. Numpy support
+
+## 2018-2024
+1. Maintenance and VTK/Qt updates
+
 ## Q2 2016
 1. Qt 5 support to be added (see topic branch [topic-qt5](https://github.com/shakes76/smili/tree/topic-qt5) for progress)
 2. Improved blending support 
